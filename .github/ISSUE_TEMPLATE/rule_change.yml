@@ -1,0 +1,24 @@
+name: Rule or rate change
+description: A UK rule, rate, threshold or official link in the tool is wrong or out of date.
+labels: ["rules"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+      description: What does the tool say now, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A link to GOV.UK, HMRC, HSE, Planning Portal, Citizens Advice or another official source.
+      placeholder: https://www.gov.uk/...
+    validations:
+      required: true
+  - type: input
+    id: from
+    attributes:
+      label: When does it apply from?
+      placeholder: e.g. 6 April 2027

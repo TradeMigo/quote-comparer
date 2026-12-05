@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Use the live tool
+    url: https://www.trademigo.co.uk/tools/compare-quotes
+    about: The free tool on trademigo.co.uk.
+  - name: Report a security problem
+    url: https://github.com/TradeMigo/quote-comparer/security/advisories/new
+    about: Please report security issues privately, not as a public issue.
